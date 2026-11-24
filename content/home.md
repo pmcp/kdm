@@ -8,6 +8,10 @@ Since 2021, *the Estate of (de Nalatenschap van) Kasper Demeulemeester* takes ca
 
 ¬ A selection of recent work (installations, publications,…) : 
 
+* **Tijdelijk Informatie Centrum, afdeling A4** (november 2026) (together with Jakob Van den Broucke)
+
+  * [performance lecture / workshop for the Werkplaats Drukwerk](https://vriendenvanbrussel.stackstorage.com/s/if2xJOXoCW51ELIY) architecture and urbanism students of the Ghent university
+  * 4 protocols: *standardization by means of re-creation*, *to whom it may concern*, *achtergronden* && *an artificial intelligence reader*
 * **l'effort / local des plantations** (november 2026)
 
   * For the coming nine years, *Section Moortebeek* gets the responsibility and possibility of maintaining the cooperative sculpture garden Jardin de la Sculpture Sociale Beeldentuin and its annex, *cooperative gallery l'effort*, which is sometimes also called local des plantations.
