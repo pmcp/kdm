@@ -15,6 +15,10 @@ Since 2021, *the Estate of (de Nalatenschap van) Kasper Demeulemeester* takes ca
 * **l'effort / local des plantations** (november 2026)
 
   * For the coming nine years, *Section Moortebeek* gets the responsibility and possibility of maintaining the cooperative sculpture garden Jardin de la Sculpture Sociale Beeldentuin and its annex, *cooperative gallery l'effort*, which is sometimes also called local des plantations.
+* ***[The Lokal Fototek Foundation: residencies ](https://fototek.tumblr.com/post/824924132566351872/get-rid-of-your-old-photos)***(march & september 2026)
+
+  * For two weeks, Vincen Beeckman and Kasper came together, at gallery Eté78 and at nadine, to prepare their upcoming exhibition at Eté78 (nov. '27)
+  * At the end of the second residency week, a short collection presentation was organised at N0dine, nadine's presentation space.
 * [44 tekeningen - 44 drawings - Joris Kerremans](https://index.nadine.be/44-tekeningen-44-drawings/) (exhibition, September 2026)
 
   * *Section Moortebeek* was founded by T.I.C. UC in 2023 and takes the 100th anniversary of the Moortebeek garden village as a starting point for thematizing and exploring utopian coexistence and living. 
